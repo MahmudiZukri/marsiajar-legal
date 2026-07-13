@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi - Marsiajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F7F7F7;
+            --card-bg: #FFFFFF;
+            --text-primary: #131F24;
+            --text-secondary: #5A6B74;
+            --primary-green: #58CC02;
+            --border-color: #E5E8EB;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #131F24;
+                --card-bg: #1B2C33;
+                --text-primary: #FFFFFF;
+                --text-secondary: #9BA9B2;
+                --primary-green: #58CC02;
+                --border-color: #2E434D;
+            }
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #131F24 0%, #1B2C33 100%);
+            color: #FFFFFF;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-green);
+        }
+
+        .header h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin: 0 0 10px 0;
+        }
+
+        .header p {
+            color: #9BA9B2;
+            font-size: 16px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 22px;
+            color: var(--primary-green);
+            margin-top: 0;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p, li {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .contact-box {
+            background: rgba(88, 204, 2, 0.1);
+            border-left: 4px solid var(--primary-green);
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .contact-box strong {
+            color: var(--text-primary);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>MARSIAJAR</h1>
+    <p>Kebijakan Privasi (Privacy Policy)</p>
+</div>
+
+<div class="container">
+    <div class="card">
+        <p><strong>Terakhir Diperbarui:</strong> 14 Juli 2026</p>
+        <p>Selamat datang di <strong>Marsiajar</strong> ("Kami", "Aplikasi"). Kami sangat menghargai dan berkomitmen penuh untuk melindungi privasi serta data pribadi Anda dan siswa/guru yang menggunakan platform pembelajaran akademik kami. Dokumen Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda.</p>
+    </div>
+
+    <div class="card">
+        <h2>🚀 1. Informasi yang Kami Kumpulkan</h2>
+        <p>Untuk menyediakan layanan pembelajaran akademik yang interaktif dan gamified, aplikasi kami mengumpulkan beberapa jenis informasi berikut:</p>
+        <ul>
+            <li><strong>Informasi Akun (Supabase Authentication):</strong> Saat Anda mendaftar atau login ke dalam aplikasi, kami mengumpulkan nama lengkap, alamat email, peran pengguna (Siswa/Guru), dan kredensial login yang diproses secara aman menggunakan protokol enkripsi standar industri.</li>
+            <li><strong>Data Pembelajaran &amp; Gamifikasi:</strong> Kami menyimpan progres kelas, riwayat tugas (*assignments*), kuis, poin, lencana (*badges*), serta status kehadiran untuk keperluan akademik Anda.</li>
+            <li><strong>Media &amp; File (Opsional):</strong> Jika Anda mengunggah foto profil atau lampiran tugas kelas melalui kamera atau galeri perangkat, aplikasi hanya mengakses file yang secara spesifik Anda pilih untuk diunggah.</li>
+            <li><strong>Data Perangkat &amp; Notifikasi (Firebase Cloud Messaging):</strong> Kami mengumpulkan token pengenal perangkat (FCM Token) guna mengirimkan pemberitahuan penting seperti pengumuman kelas baru, pengingat tugas, dan pembaruan materi akademik.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🛡️ 2. Penggunaan &amp; Keamanan Informasi</h2>
+        <p>Informasi yang dikumpulkan semata-mata digunakan untuk:</p>
+        <ul>
+            <li>Mengoperasikan dan memelihara fitur-fitur pembelajaran dalam aplikasi Marsiajar.</li>
+            <li>Mengidentifikasi autentikasi pengguna secara aman (mencegah akses tanpa izin menggunakan *Row Level Security* / RLS pada database Supabase).</li>
+            <li>Mengirimkan notifikasi akademik yang relevan secara *real-time*.</li>
+            <li>Meningkatkan stabilitas dan performa aplikasi.</li>
+        </ul>
+        <p>Kami <strong>tidak pernah menjual, menyewakan, atau membagikan</strong> data pribadi Anda kepada pihak ketiga untuk tujuan periklanan atau pemasaran komersial.</p>
+    </div>
+
+    <div class="card">
+        <h2>🔒 3. Hak Akses &amp; Kontrol Pengguna</h2>
+        <p>Anda memiliki hak penuh atas data pribadi Anda di dalam platform Marsiajar:</p>
+        <ul>
+            <li><strong>Akses &amp; Perubahan Data:</strong> Anda dapat melihat dan memperbarui profil atau alamat email Anda kapan saja langsung melalui menu Pengaturan (*Settings*) di aplikasi.</li>
+            <li><strong>Penghapusan Akun &amp; Data:</strong> Anda berhak meminta penghapusan akun beserta seluruh data akademik Anda dengan menghubungi tim dukungan kami.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📚 4. Privasi Anak &amp; Siswa di Bawah Umur</h2>
+        <p>Aplikasi Marsiajar dirancang sebagai lingkungan pembelajaran akademik yang aman. Jika platform digunakan oleh siswa di bawah usia 13 tahun atau yang belum cukup umur menurut hukum setempat, penggunaan akun harus berada di bawah pengawasan serta persetujuan dari orang tua, wali, atau institusi sekolah terkait.</p>
+    </div>
+
+    <div class="card">
+        <h2>✨ 5. Perubahan Kebijakan Privasi</h2>
+        <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu agar selaras dengan perkembangan fitur aplikasi maupun regulasi hukum yang berlaku. Setiap perubahan penting akan diinformasikan melalui notifikasi dalam aplikasi atau pembaruan halaman ini.</p>
+    </div>
+
+    <div class="card">
+        <h2>📧 6. Hubungi Kami</h2>
+        <p>Jika Anda memiliki pertanyaan, kendala, atau permintaan terkait Kebijakan Privasi ini maupun pengelolaan data Anda, silakan hubungi pengembang melalui:</p>
+        <div class="contact-box">
+            <strong>Email Pengembang / Support:</strong><br>
+            <a href="mailto:mahmudizukri@gmail.com" style="color: var(--primary-green); font-weight: 600; text-decoration: none;">mahmudizukri@gmail.com</a>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    &copy; 2026 Marsiajar Learning Management System. All rights reserved.
+</div>
+
+</body>
+</html>
